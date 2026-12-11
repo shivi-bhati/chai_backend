@@ -8,6 +8,9 @@ app.get("/",(req,res)=>{
     res.send("Hello world")
 })
 
+app.get("/app",(req,res)=>{
+    res.json({ name: "shivangi", phone: 1234567890})
+})
 app.listen(PORT,()=>{
     console.log(`Server is listening on http://localhost:${PORT}`)
 })
